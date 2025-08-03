@@ -22,6 +22,9 @@ This project provides a platform for solving Data Structures and Algorithms (DSA
 ### Requirements
 See `requirements.txt` for required Python packages.
 
+### Deployed App
+[Link] https://autogen-bjsqcph7wcdlw9nx63zuapp.streamlit.app/
+
 
 
 
