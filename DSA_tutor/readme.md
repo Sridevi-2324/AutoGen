@@ -17,16 +17,12 @@ This project provides a platform for solving Data Structures and Algorithms (DSA
 
 ### Getting Started
 1. Install dependencies: `pip install -r requirements.txt`
-2. Run the main application: `python main.py`
+2. Run the main application: `streamlit run app.py`
 
 ### Requirements
 See `requirements.txt` for required Python packages.
 
-### Code Workflow
 
-Below is a visual representation of the code workflow:
-
-![DSA Nexus Workflow](../dsa-nexus-workflow.png)
 
 
 
